@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="《如果光有声音》——一款以旋律为线索、以光为答案的治愈系 2D 音乐解谜游戏。">
+  <meta name="theme-color" content="#080a0d">
+  <title>如果光有声音｜原创音乐解谜游戏</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="返回顶部">
+      <span class="brand-mark">L</span>
+      <span class="brand-name">LIGHT / SOUND</span>
+    </a>
+    <nav class="desktop-nav" aria-label="主导航">
+      <a href="#story">故事</a>
+      <a href="#worlds">世界</a>
+      <a href="#mechanics">玩法</a>
+      <a href="#sound">声音</a>
+      <a href="#about">关于</a>
+    </nav>
+    <button class="sound-toggle" type="button" aria-label="播放背景音乐" aria-pressed="false">
+      <span class="equalizer" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="sound-label">开启声音</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-image" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+      <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow">ORIGINAL 2D MUSIC PUZZLE · 2024</p>
+        <h1 id="hero-title">
+          <img src="image/start_anim.png" alt="如果光有声音">
+        </h1>
+        <p class="hero-subtitle">倾听旋律的缺口，点亮沉睡的世界。</p>
+        <div class="hero-actions">
+          <button class="primary-action js-play-intro" type="button">
+            <span class="play-icon" aria-hidden="true"></span>
+            <span>聆听序曲</span>
+          </button>
+          <a class="text-action" href="#story">进入光的世界 <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <p><span>AWARD</span>拓竹杯 · 清华大学第七届软件开发大赛 特等奖</p>
+        <p class="hero-scroll">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></p>
+      </div>
+    </section>
+
+    <section class="statement section" id="story">
+      <div class="section-index reveal">01 / PREMISE</div>
+      <div class="statement-grid">
+        <h2 class="display-title reveal">如果光<br>真的有<span>声音</span></h2>
+        <div class="statement-copy reveal">
+          <p class="lead">这是一片由光芒与旋律书写秩序的世界。如今，稳态逐渐磨损，光芒式微，旋律不再。</p>
+          <p>你将成为艾尔塔拉——循着藏在音乐中的线索，复述、补全、倒放旋律，改变音调，唤醒机关。每一次正确的弹奏，都会让迷宫重新拥有光。</p>
+          <div class="facts">
+            <div><strong>2D</strong><span>横版解谜</span></div>
+            <div><strong>03</strong><span>象征世界</span></div>
+            <div><strong>100%</strong><span>原创美术与音乐</span></div>
+          </div>
+        </div>
+      </div>
+      <figure class="wide-media reveal">
+        <img src="image/sky3.png" alt="天空关卡中由金色线条构成的琴键与机关">
+        <figcaption><span>FIG. 01</span> 天空场景 · 光芒沿着琴键与机关流动</figcaption>
+      </figure>
+    </section>
+
+    <section class="worlds section" id="worlds">
+      <div class="section-heading reveal">
+        <div>
+          <div class="section-index">02 / WORLDS</div>
+          <h2>三种秩序，<br>三段回响。</h2>
+        </div>
+        <p>每个世界由一种几何符号、一套色彩秩序与一段音乐隐喻共同构成。选择一扇门，让旋律带你向前。</p>
+      </div>
+
+      <div class="world-grid">
+        <article class="world-card world-sky reveal">
+          <img src="image/start_sky.png" alt="天空关卡入口画面">
+          <div class="world-shade"></div>
+          <span class="world-number">01</span>
+          <div class="world-copy">
+            <p>CROSS / REDEMPTION</p>
+            <h3>天空</h3>
+            <span>十字象征救赎。醒来，点亮三盏长明灯。</span>
+          </div>
+          <i class="world-symbol" aria-hidden="true">＋</i>
+        </article>
+        <article class="world-card world-forest reveal">
+          <img src="image/start_forest.png" alt="森林关卡入口画面">
+          <div class="world-shade"></div>
+          <span class="world-number">02</span>
+          <div class="world-copy">
+            <p>TRIANGLE / DISORDER</p>
+            <h3>森林</h3>
+            <span>三角象征失序。在迷雾与危险中小心前行。</span>
+          </div>
+          <i class="world-symbol" aria-hidden="true">△</i>
+        </article>
+        <article class="world-card world-dream reveal">
+          <img src="image/start_dream.png" alt="梦境关卡入口画面">
+          <div class="world-shade"></div>
+          <span class="world-number">03</span>
+          <div class="world-copy">
+            <p>CIRCLE / RECURSION</p>
+            <h3>梦境</h3>
+            <span>圆形象征轮回。于梦境深处寻找真正的出口。</span>
+          </div>
+          <i class="world-symbol" aria-hidden="true">○</i>
+        </article>
+      </div>
+    </section>
+
+    <section class="mechanics section" id="mechanics">
+      <div class="section-index reveal">03 / HOW TO PLAY</div>
+      <div class="mechanics-layout">
+        <div class="mechanics-visual reveal">
+          <img src="image/sky5.png" alt="艾尔塔拉在天空迷宫中踩击琴键解谜">
+          <div class="image-note"><span>IN-GAME</span> 聆听，然后行动</div>
+        </div>
+        <div class="mechanics-copy">
+          <h2 class="reveal">让耳朵<br>成为<span>钥匙。</span></h2>
+          <p class="mechanics-intro reveal">视觉告诉你身处何处，声音告诉你下一步去哪里。谜题的答案一直在背景音乐里。</p>
+          <ol class="process-list">
+            <li class="reveal">
+              <span>01</span>
+              <div><h3>聆听 · Listen</h3><p>捕捉旋律的节奏、重复与缺失，寻找隐藏提示。</p></div>
+            </li>
+            <li class="reveal">
+              <span>02</span>
+              <div><h3>解读 · Decode</h3><p>判断需要复述、补全、倒放，还是改变一个八度。</p></div>
+            </li>
+            <li class="reveal">
+              <span>03</span>
+              <div><h3>演奏 · Perform</h3><p>操纵艾尔塔拉，以正确顺序与间隔踩下琴键。</p></div>
+            </li>
+            <li class="reveal">
+              <span>04</span>
+              <div><h3>点亮 · Illuminate</h3><p>激活机关与房间，最终唤醒遗失的长明灯。</p></div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="sound-lab section" id="sound">
+      <img class="floating-sprite sprite-left" src="Assets/dandelion/4.png" alt="" aria-hidden="true">
+      <img class="floating-sprite sprite-right" src="Assets/lamp/2.0.png" alt="" aria-hidden="true">
+      <div class="sound-intro reveal">
+        <div class="section-index">04 / SOUND LAB</div>
+        <h2>听见光的<br><em>五个音阶</em></h2>
+        <p>点击琴键，演奏一小段属于你的光。谜题从来不是沉默的。</p>
+      </div>
+      <div class="keys" aria-label="可演奏的五个琴键">
+        <button class="key reveal" type="button" data-note="Assets/music/do-1.mp3" aria-label="播放 Do"><span>Do</span><i>01</i></button>
+        <button class="key reveal" type="button" data-note="Assets/music/fre-1.mp3" aria-label="播放 Re"><span>Re</span><i>02</i></button>
+        <button class="key reveal" type="button" data-note="Assets/music/mi-1.mp3" aria-label="播放 Mi"><span>Mi</span><i>03</i></button>
+        <button class="key reveal" type="button" data-note="Assets/music/fa-1.mp3" aria-label="播放 Fa"><span>Fa</span><i>04</i></button>
+        <button class="key reveal" type="button" data-note="Assets/music/si-1.mp3" aria-label="播放 Si"><span>Si</span><i>05</i></button>
+      </div>
+      <div class="sound-caption reveal"><span class="pulse-dot"></span> INTERACTIVE · USE HEADPHONES FOR THE FULL EXPERIENCE</div>
+    </section>
+
+    <section class="systems section">
+      <div class="section-heading reveal">
+        <div>
+          <div class="section-index">05 / ELEMENTS</div>
+          <h2>一套会回应<br>旋律的世界。</h2>
+        </div>
+        <p>机关并非静止的装饰。时钟倒转音乐，蒲公英改变八度，光点穿过迷宫，长明灯把你送往下一个世界。</p>
+      </div>
+      <div class="system-grid">
+        <article class="system-card reveal">
+          <span>01</span><img src="Assets/clock/01.png" alt="时钟机关"><h3>时钟</h3><p>倒转音乐，让既定的旋律拥有另一种读法。</p>
+        </article>
+        <article class="system-card reveal">
+          <span>02</span><img src="Assets/dandelion/4.png" alt="蒲公英机关"><h3>蒲公英</h3><p>释放光点，并将琴键升高或降低一个八度。</p>
+        </article>
+        <article class="system-card reveal">
+          <span>03</span><img src="Assets/lamp/2.0.png" alt="长明灯"><h3>长明灯</h3><p>每个世界唯一的出口，也是所有谜题的终点。</p>
+        </article>
+        <article class="system-card reveal">
+          <span>04</span><img src="Assets/jellyfish/1.png" alt="发光水母"><h3>水母</h3><p>美丽而危险。在黑暗中保持对未知的敬畏。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery section" aria-labelledby="gallery-title">
+      <div class="gallery-title reveal">
+        <div class="section-index">06 / ORIGINAL ART</div>
+        <h2 id="gallery-title">哥特复古 × 魔幻主义</h2>
+        <p>除字体外，游戏内美术资产皆为原创。</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-large reveal"><img src="image/forest1.png" alt="森林关卡全景"><figcaption>FOREST / 01</figcaption></figure>
+        <figure class="reveal"><img src="image/sky4.png" alt="天空关卡机关"><figcaption>SKY / 04</figcaption></figure>
+        <figure class="reveal"><img src="image/forest3.png" alt="森林关卡细节"><figcaption>FOREST / 03</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <img class="player-sprite" src="Assets/player/角色_静止/1.png" alt="艾尔塔拉角色">
+      <div class="about-copy reveal">
+        <div class="section-index">07 / THE PROJECT</div>
+        <h2>由三个人，<br>共同点亮。</h2>
+        <p>一款诞生于校园的原创游戏：从世界观、谜题与程序，到画面与每一段音乐，都围绕“声音能否被看见”这一问题展开。</p>
+      </div>
+      <div class="team reveal">
+        <div><span>音乐 · 美术 · 程序</span><strong>周子睿</strong></div>
+        <div><span>策划 · 程序 · 场景</span><strong>潘翠青</strong></div>
+        <div><span>策划 · 剧情 · 程序</span><strong>蒋韵涵</strong></div>
+      </div>
+      <div class="tool-row reveal">
+        <span>BUILT WITH</span><b>UNITY</b><b>PHOTOSHOP</b><b>FL STUDIO</b><b>PROCREATE</b>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <img src="image/start_anim.png" alt="如果光有声音">
+      <p>愿你循着旋律，找到自己的长明灯。</p>
+    </div>
+    <div class="footer-meta">
+      <p>ORIGINAL MUSIC PUZZLE GAME</p>
+      <a href="#top">BACK TO LIGHT ↑</a>
+    </div>
+  </footer>
+
+  <audio id="intro-audio" src="Assets/music/bgmStart.wav" preload="none" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
