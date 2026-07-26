@@ -557,7 +557,7 @@ figcaption span { color: var(--gold); }
 }
 /* Final links layout: title left, complete URLs right, identical type size. */
 .inline-links {
-  --link-type-size: clamp(21px, 2vw, 28px);
+  --link-type-size: clamp(16px, 1.45vw, 20px);
   display: grid;
   grid-template-columns: 190px minmax(0, 1fr);
   column-gap: 64px;
@@ -641,4 +641,37 @@ figcaption span { color: var(--gold); }
   }
   .inline-link strong,
   .inline-link small { font-size: 22px; }
+}
+/* Final QR code row below the compact project links. */
+.qrcode-list {
+  width: min(720px, 100%);
+  margin: 30px auto 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+  text-align: center;
+}
+.qrcode-list figure { margin: 0; }
+.qrcode-list img {
+  width: 126px;
+  aspect-ratio: 1;
+  margin: 0 auto;
+  padding: 7px;
+  background: #fff;
+}
+.qrcode-list figcaption {
+  display: block;
+  justify-content: initial;
+  padding: 10px 0 0;
+  color: rgba(255,255,255,.72);
+  font: 12px/1.45 "SongLocal", "Noto Serif SC", serif;
+  letter-spacing: 0;
+}
+
+@media (max-width: 720px) {
+  .inline-link strong,
+  .inline-link small { font-size: 17px; }
+  .qrcode-list { gap: 10px; margin-top: 26px; }
+  .qrcode-list img { width: min(25vw, 110px); padding: 5px; }
+  .qrcode-list figcaption { font-size: 10px; }
 }
