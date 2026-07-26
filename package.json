@@ -1,0 +1,13 @@
+{
+  "name": "light-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pdf": "node export-pdf.mjs",
+    "pdf:install-browser": "playwright install chromium"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1",
+    "playwright": "^1.57.0"
+  }
+}

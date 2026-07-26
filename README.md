@@ -131,3 +131,18 @@ Photoshop 2019cc
 FL Studio 20  
 Procreate  
 
+
+## 网页作品集导出 PDF
+
+网页作品集可以通过 Playwright 直接渲染为 PDF。文字仍可选择和搜索，背景、字体、图片与网页样式都会保留。
+
+首次使用：
+
+```bash
+npm install
+npm run pdf
+```
+
+生成结果位于 `dist/如果光有声音-作品集.pdf`。
+
+页面顺序、单页宽度、高度和自定义区块分页都在 `pdf.config.mjs` 中设置。`height: "auto"` 会读取网页实际高度；设置 `selector` 可以把同一 HTML 中的指定区块单独导出为一页。

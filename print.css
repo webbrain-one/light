@@ -1,0 +1,56 @@
+/*
+ * 此文件只在 export-pdf.mjs 运行时注入，不会改变网页的正常浏览效果。
+ */
+
+html.pdf-export,
+html.pdf-export body {
+  margin: 0 !important;
+  overflow: visible !important;
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+}
+
+html.pdf-export *,
+html.pdf-export *::before,
+html.pdf-export *::after {
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
+  animation: none !important;
+  transition: none !important;
+  caret-color: transparent !important;
+}
+
+html.pdf-export .reveal {
+  opacity: 1 !important;
+  transform: none !important;
+  transition-delay: 0s !important;
+}
+
+html.pdf-export.pdf-hide-navigation .site-header,
+html.pdf-export.pdf-hide-navigation .page-marker,
+html.pdf-export .cursor-glow,
+html.pdf-export audio {
+  display: none !important;
+}
+
+html.pdf-export .pdf-video-poster {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #000;
+}
+
+/*
+ * selector 分页模式：把完整网页向上移动到目标区块的位置，
+ * PDF 只截取目标区块高度，但内容仍由浏览器作为 HTML/CSS 渲染。
+ */
+html.pdf-export.pdf-focus-mode body {
+  transform: translateY(calc(-1 * var(--pdf-offset-y, 0px))) !important;
+  transform-origin: top left !important;
+}
+
+@page {
+  margin: 0;
+}
