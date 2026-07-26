@@ -81,3 +81,9 @@ document.querySelectorAll('a[href^="#"]').forEach((link) => {
     target.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 });
+
+window.addEventListener('load', () => {
+  if (!window.location.hash) return;
+  const target = document.querySelector(window.location.hash);
+  if (target) target.scrollIntoView({ behavior: 'auto', block: 'start' });
+});

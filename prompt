@@ -7,7 +7,7 @@ https://vision-language-kinematics.github.io/
 
 
 
-你按照这个关卡的顺序，重新组织
+你按照这个关卡的顺序，在现有的网页的基础上，增加网页，每一关都要有一个单独的页面介绍。如果有重复的内容，也可以删除。并且按照这个配色调整网页的配色。尽量多展示assets里面的内容 比如 altar lamp，clock jellyfish gear 属于第一关，tree stone dandelion 属于第二关之类的，还有很多key room 可以作装饰。
 
 第一关 Sky：深蓝色+金色+黑色
 #253063
@@ -20,15 +20,18 @@ https://vision-language-kinematics.github.io/
 #d190ae
 #b488e3
 
-在最后需要附上链接
-网页链接 
+
+在最后增加一个页面，展示这些链接：
+如果光有声音：
+网页链接：https://zr-zhou0o0.github.io/light/
 项目仓库：https://github.com/zr-zhou0o0/light
 音乐：https://github.com/zr-zhou0o0/light/blob/main/Assets/music/bgmStart.wav
-音乐：
 https://github.com/zr-zhou0o0/light/blob/main/Assets/music/bgm_room2.mp3
 https://github.com/zr-zhou0o0/light/blob/main/Assets/music/bgm_room3.mp3
 https://github.com/zr-zhou0o0/light/blob/main/Assets/music/bgm_room5%20with%20internal.mp3.meta
 https://github.com/zr-zhou0o0/light/blob/main/Assets/music/startForest.mp3
 
 演示视频：
-网页：
+https://github.com/zr-zhou0o0/light/blob/main/%E6%BC%94%E7%A4%BA%E8%A7%86%E9%A2%91.mp4
+
+DecomVoxel 项目网页：https://zr-zhou0o0.github.io/DecomVoxel-Webpage/
