@@ -1,3 +1,4 @@
+// 运行 npm run pdf 即可导出
 export default {
   // 最终 PDF 的文件名。
   output: "dist/如果光有声音-作品集.pdf",
